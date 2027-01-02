@@ -39,6 +39,33 @@ I'm an **AI Associate at Reyes Holdings**, where I use AI to streamline and auto
 
 ---
 
+### 🐉 Smok — Local-First Coding Agent
+
+A coding agent that works with any tool-capable model: a local one through Ollama, a hosted API, or a Codex or Claude subscription. *Smok* means "dragon" in Polish.
+
+- **Asks before it acts** — shows each edit as a diff and, by default, waits for approval before it writes a file or runs a command
+- **Has to pass your checks** — require a test command, and Smok won't report success until it passes
+- **Easy to undo** — checkpoints its file edits, so the last change can be rolled back
+- **One core, three ways in** — terminal, browser app, or desktop app
+- **Stack** — Python · FastAPI · React · Tauri · MCP · Ollama
+
+🔗 **[View the repo →](https://github.com/Mpawlowski5467/smok)**
+
+---
+
+### 🛡️ Veil — Privacy Layer for AI Prompts
+
+Runs on your own computer. It masks private values before an AI call, then restores them in the reply.
+
+- **Masks what it detects** — emails, phone numbers, card numbers, API keys, and any names you register become placeholders like `[EMAIL_1]`
+- **Works with Claude Code and Codex** — through a local gateway, or as a Python library in your own code
+- **Checkable** — a built-in check confirms that an exchange was masked, forwarded, and restored
+- **Stack** — Python · SQLite, with no dependencies in the base library
+
+🔗 **[View the repo →](https://github.com/Mpawlowski5467/veil)**
+
+---
+
 ### 🧵 Loom — Local-First AI Memory System
 
 A self-hosted knowledge engine that turns scattered notes and conversations into a queryable, interconnected memory graph — running entirely on your own hardware.
@@ -136,11 +163,13 @@ flowchart LR
 ### 🚀 What I'm Working On
 
 - 💼 &nbsp;Automating business processes as an **AI Associate at Reyes Holdings**
+- 🐉 &nbsp;Building **[Smok](https://github.com/Mpawlowski5467/smok)** — a local-first, model-agnostic coding agent
+- 🛡️ &nbsp;Building **[Veil](https://github.com/Mpawlowski5467/veil)** — a privacy layer that masks private values in AI prompts
 - 🧵 &nbsp;Building **[Loom](https://github.com/Mpawlowski5467/Loom)** — a local-first AI memory system with a multi-agent backend
 - 🏟️ &nbsp;Shipping **[SportsDash](https://github.com/Mpawlowski5467/SportsDash)** — a self-hosted sports dashboard for ten sports
 - 🤖 &nbsp;Self-hosting local LLMs on an **RTX 3060 12GB**
 - 🖥️ &nbsp;Running a **17-container Proxmox homelab** — managed as code, backed up off-site, monitored end to end
-- 🐧 &nbsp;Daily drivers: **Omarchy** desktop · **MacBook Air M2** · **ThinkPad T14**
+- 🐧 &nbsp;Daily drivers: **Omarchy** desktop · **MacBook Pro (M5 Pro)** · **ThinkPad T14**
 
 ---
 
